@@ -1,0 +1,196 @@
+/* =========================================================
+   style.css : design global (Membre D)
+   Palette, typographie, header, menu, pied de page
+   ========================================================= */
+
+/* ===== Palette ===== */
+:root {
+  --encre:        #0b2b3a;  /* bleu pétrole très sombre : header/footer */
+  --petrole:      #0f4c5c;  /* couleur principale */
+  --lagon:        #1f8a8a;  /* couleur secondaire, liens, boutons */
+  --menthe:       #cfeee6;  /* fond doux, survols */
+  --safran:       #ffb703;  /* accent : un seul point chaud, à utiliser avec parcimonie */
+  --fond:         #f4f8f7;
+  --surface:      #ffffff;
+  --texte:        #1c2b33;
+  --texte-doux:   #4a5d66;
+  --texte-clair:  #f4fbf9;
+  --bordure:      #d6e4e1;
+
+  --rayon: 8px;
+  --largeur-max: 1100px;
+}
+
+/* ===== Base et typographie ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--texte);
+  background: var(--fond);
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+  color: var(--petrole);
+}
+
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.25rem; }
+
+p {
+  max-width: 70ch;
+}
+
+a {
+  color: var(--lagon);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--petrole);
+}
+
+/* Focus visible pour la navigation au clavier */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--safran);
+  outline-offset: 2px;
+}
+
+/* ===== Header ===== */
+header {
+  background: linear-gradient(135deg, var(--encre) 0%, var(--petrole) 100%);
+  color: var(--texte-clair);
+  padding: 1.25rem 2rem;
+  border-bottom: 4px solid var(--safran);
+}
+
+header h1,
+header h2,
+header p {
+  margin: 0;
+  color: var(--texte-clair);
+}
+
+header h1 {
+  font-size: 1.6rem;
+  letter-spacing: 0.01em;
+}
+
+/* ===== Menu ===== */
+nav {
+  background: var(--encre);
+  padding: 0 2rem;
+}
+
+/* Si le menu est dans le header, il garde le même fond */
+header nav {
+  background: transparent;
+  padding: 0;
+  margin-top: 0.75rem;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end; /* menu aligné à droite */
+  gap: 0.25rem;
+}
+
+nav a {
+  display: block;
+  padding: 0.85rem 1rem;
+  color: var(--texte-clair);
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 3px solid transparent;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--safran);
+  background: rgba(255, 255, 255, 0.06);
+  border-bottom-color: var(--safran);
+}
+
+/* Page courante : ajoutez class="actif" ou aria-current="page" au lien */
+nav a.actif,
+nav a[aria-current="page"] {
+  color: var(--safran);
+  border-bottom-color: var(--safran);
+}
+
+/* ===== Pied de page ===== */
+footer {
+  margin-top: auto; /* pousse le footer en bas de page */
+  padding: 2rem 1.5rem;
+  background: var(--encre);
+  color: var(--texte-clair);
+  text-align: center;
+  border-top: 4px solid var(--safran);
+}
+
+footer p {
+  margin: 0.25rem auto;
+  color: var(--texte-clair);
+}
+
+footer a {
+  color: var(--menthe);
+}
+
+footer a:hover {
+  color: var(--safran);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  header,
+  nav {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0;
+  }
+
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.4rem; }
+}
+
+/* Respect des préférences de mouvement réduit */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  nav a {
+    transition: none;
+  }
+}
