@@ -1,9 +1,8 @@
 # boutique-afrique-style
 
-# AFRISHOP
 
 ## Présentation
-AFRISHOP est un site web de boutique en ligne
+Boutique-afrique-style est un site web de boutique en ligne
 permettant aux utilisateurs de découvrir des produits
 et de consulter leurs prix.
 
