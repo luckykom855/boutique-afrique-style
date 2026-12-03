@@ -1,28 +1,77 @@
-
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initialscale=1.0">
- <title>Notre Catalogue</title>
- <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <title>Catalogue - Boutique Afrique Style</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/catalogue.css">
 </head>
 <body>
- <header>
- <nav>
- <ul>
- <li><a href="index.html">Accueil</a></li>
- <li><a href="catalogue.html">Catalogue</a></li>
- <li><a href="contact.html">Contact</a></li>
- </ul>
- </nav>
- </header>
- <main>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="catalogue.html">Catalogue</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
- </main>
- <footer>
- <p>&copy; 2026 Boutique Afrique Style</p>
- </footer>
+  <main>
+    <div class="titre-page">
+      <h1>Catalogue</h1>
+      <p class="panier">Panier : <span id="compteur">0</span></p>
+    </div>
+
+    <div class="grille">
+      <div class="carte">
+        <img src="images/robes.jpeg" alt="Robe Wax">
+        <h3>Robe Wax</h3>
+        <p class="prix">25 000 FCFA</p>
+        <button onclick="ajouterPanier()">Ajouter au panier</button>
+      </div>
+
+      <div class="carte">
+        <img src="images/images.jpeg" alt="Chemise Bogolan">
+        <h3>Chemise Bogolan</h3>
+        <p class="prix">18 000 FCFA</p>
+        <button onclick="ajouterPanier()">Ajouter au panier</button>
+      </div>
+
+      <div class="carte">
+        <img src="images/sac-kente.jpeg" alt="Sac Kente">
+        <h3>Sac Kente</h3>
+        <p class="prix">15 000 FCFA</p>
+        <button onclick="ajouterPanier()">Ajouter au panier</button>
+      </div>
+
+      <div class="carte">
+        <img src="images/ensemble-bazin.jpeg" alt="Ensemble Bazin">
+        <h3>Ensemble Bazin</h3>
+        <p class="prix">35 000 FCFA</p>
+        <button onclick="ajouterPanier()">Ajouter au panier</button>
+      </div>
+
+      <div class="carte">
+        <img src="images/collier-perles.jpeg" alt="Collier Perles">
+        <h3>Collier Perles</h3>
+        <p class="prix">8 500 FCFA</p>
+        <button onclick="ajouterPanier()">Ajouter au panier</button>
+      </div>
+
+      <div class="carte">
+        <img src="images/ssandales-cuir.jpeg" alt="Sandales Cuir">
+        <h3>Sandales Cuir</h3>
+        <p class="prix">14 000 FCFA</p>
+        <button onclick="ajouterPanier()">Ajouter au panier</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Boutique Afrique Style - 2026</p>
+  </footer>
+
+  <script src="js/catalogue.js"></script>
 </body>
 </html>
