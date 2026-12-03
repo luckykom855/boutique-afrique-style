@@ -18,7 +18,7 @@ formulaire.addEventListener("submit", function(event) {
         return;
     }
 
-    alert("Merci " + nom + " ! Votre message a bien été envoyé.");
+    alert("Merci " + nom + " ! Votre message a bien été envoyé merci!.");
 
     formulaire.reset();
 });
